@@ -1,0 +1,6 @@
+pycache_/
+*.pyc
+.env
+.tfstate
+.terraform/
+test_results.json

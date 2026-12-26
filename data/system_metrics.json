@@ -1,0 +1,90 @@
+[
+  {
+    "timestamp": "2026-12-26T03:00:00",
+    "phase": "Baseline",
+    "active_instances": 2,
+    "avg_cpu_percent": 18.4,
+    "avg_memory_percent": 39.0,
+    "avg_response_time_ms": 82,
+    "p95_response_time_ms": 124,
+    "error_rate_percent": 0.0,
+    "scaling_event": "None"
+  },
+  {
+    "timestamp": "2026-12-26T10:00:00",
+    "phase": "Pre-Flash Ramp",
+    "active_instances": 2,
+    "avg_cpu_percent": 54.0,
+    "avg_memory_percent": 51.2,
+    "avg_response_time_ms": 168,
+    "p95_response_time_ms": 265,
+    "error_rate_percent": 0.1,
+    "scaling_event": "Monitoring closely"
+  },
+  {
+    "timestamp": "2026-12-26T11:00:00",
+    "phase": "Flash Sale 1 Surge",
+    "active_instances": 2,
+    "avg_cpu_percent": 82.6,
+    "avg_memory_percent": 68.5,
+    "avg_response_time_ms": 412,
+    "p95_response_time_ms": 760,
+    "error_rate_percent": 1.8,
+    "scaling_event": "Scale Out Triggered (2 -> 3)"
+  },
+  {
+    "timestamp": "2026-12-26T12:00:00",
+    "phase": "Flash Sale 1 Peak (Stabilised)",
+    "active_instances": 3,
+    "avg_cpu_percent": 58.2,
+    "avg_memory_percent": 56.4,
+    "avg_response_time_ms": 195,
+    "p95_response_time_ms": 310,
+    "error_rate_percent": 0.2,
+    "scaling_event": "Scale Out Complete"
+  },
+  {
+    "timestamp": "2026-12-26T15:00:00",
+    "phase": "Afternoon Normal",
+    "active_instances": 2,
+    "avg_cpu_percent": 31.0,
+    "avg_memory_percent": 44.8,
+    "avg_response_time_ms": 110,
+    "p95_response_time_ms": 165,
+    "error_rate_percent": 0.0,
+    "scaling_event": "Scaled In (3 -> 2)"
+  },
+  {
+    "timestamp": "2026-12-26T19:00:00",
+    "phase": "Mega Sale Surge",
+    "active_instances": 3,
+    "avg_cpu_percent": 86.1,
+    "avg_memory_percent": 74.2,
+    "avg_response_time_ms": 468,
+    "p95_response_time_ms": 890,
+    "error_rate_percent": 2.4,
+    "scaling_event": "Scale Out Triggered (3 -> 4)"
+  },
+  {
+    "timestamp": "2026-12-26T20:00:00",
+    "phase": "Mega Sale Peak (Stabilised)",
+    "active_instances": 4,
+    "avg_cpu_percent": 54.8,
+    "avg_memory_percent": 55.1,
+    "avg_response_time_ms": 188,
+    "p95_response_time_ms": 295,
+    "error_rate_percent": 0.1,
+    "scaling_event": "Scale Out Complete"
+  },
+  {
+    "timestamp": "2026-12-26T22:00:00",
+    "phase": "Cool-Down",
+    "active_instances": 2,
+    "avg_cpu_percent": 24.5,
+    "avg_memory_percent": 42.3,
+    "avg_response_time_ms": 98,
+    "p95_response_time_ms": 145,
+    "error_rate_percent": 0.0,
+    "scaling_event": "Scaled In (4 -> 2)"
+  }
+]
