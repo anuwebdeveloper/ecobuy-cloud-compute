@@ -5,7 +5,7 @@ dnf update -y
 dnf install -y python3 python3-pip git
 
 mkdir -p /opt/ecobuy
-git clone https://github.com/anuradha-bishnoi/ecobuy-cloud-compute.git /opt/ecobuy
+git clone https://github.com/anuwebdeveloper/ecobuy-cloud-compute.git /opt/ecobuy
 
 python3 -m pip install --upgrade pip
 python3 -m pip install -r /opt/ecobuy/requirements.txt
